@@ -17,7 +17,7 @@
 <meta name="twitter:image" content="https://kluzar.com/logo.png">
 <link rel="icon" href="/favicon.png">
 <link rel="apple-touch-icon" href="/favicon.png">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://pagead2.googlesyndication.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://www.google-analytics.com; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://*.googlesyndication.com https://*.doubleclick.net https://www.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://*.googlesyndication.com https://*.doubleclick.net https://www.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://*.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://*.googlesyndication.com https://*.doubleclick.net https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.doubleclick.net https://www.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <style>
 @font-face{font-family:"Inter";font-weight:400;font-display:swap;src:url(assets/framerusercontent.com/assets/5vvr9Vy74if2I6bQbJvbw7SY1pQ.woff2) format("woff2")}
 @font-face{font-family:"Inter";font-weight:500;font-display:swap;src:url(assets/framerusercontent.com/assets/5A3Ce6C9YYmCjpQx9M4inSaKU.woff2) format("woff2")}
@@ -60,6 +60,15 @@ footer .row{display:flex;flex-wrap:wrap;gap:8px 0;justify-content:space-between}
 @keyframes kluzar-drop{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:760px){.list{grid-template-columns:1fr}h1{font-size:38px}header{border-radius:24px;flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.section{max-width:1100px;margin:8px auto 0;padding:8px 0}
+.section h2{font-family:"Manrope",sans-serif;font-size:34px;line-height:1.15;letter-spacing:-.02em;margin:40px 0 12px}
+.section h3{font-family:"Manrope",sans-serif;font-size:21px;margin:24px 0 8px}
+.section p,.section li{color:#444;max-width:820px}
+.section ul{padding-left:20px}
+.card ul{color:#737373;padding-left:18px;margin:8px 0}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:20px}
+@media(max-width:760px){.steps{grid-template-columns:1fr}.section h2{font-size:28px}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T30S2TK79K"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-T30S2TK79K');</script>
@@ -134,15 +143,19 @@ footer .row{display:flex;flex-wrap:wrap;gap:8px 0;justify-content:space-between}
 <p>Support is given in English, and the team replies to every email and WhatsApp message sent through the channels on this page.</p>
 </div>
 </div>
+<section class="section">
+<h2>Keeping your information safe</h2>
+<p>When you contact support, we use what you send — your name, your website address, your description of the issue and any screenshot — only to find your service, fix the problem or make the change you asked for, and reply to you. Never send your password to support: the Kluzar team will never ask for it, and account sign-in happens only through <a href="https://accounts.kluzar.com/">accounts.kluzar.com</a>. How this page handles data, including analytics and advertising cookies, is explained in the <a href="https://support.kluzar.com/privacy/">support privacy policy</a>.</p>
+</section>
 </main>
 <footer>
 <div class="row">
-<span>© Kluzar 2026</span>
+<span>© 2026 Kluzar. All rights reserved.</span>
 <span><a href="https://kluzar.com/">Home</a><a href="https://services.kluzar.com/">Services</a><a href="https://payments.kluzar.com/?return=https://support.kluzar.com/">Pricing</a><a href="https://faq.kluzar.com/">FAQ</a><a href="https://contact.kluzar.com/">Contact</a><a href="https://dash.kluzar.com">Dashboard</a><a href="https://payments.kluzar.com/?return=https://support.kluzar.com/">Payments</a><a href="https://support.kluzar.com/" style="background:#171717;color:#fff;padding:6px 14px;border-radius:100px">Support</a></span>
 </div>
-<p><a href="mailto:info@kluzar.com">info@kluzar.com</a> · +92 328 5049744 · Sialkot, Pakistan · Serving businesses worldwide · <a href="https://kluzar.com/privacy.html">Privacy Policy</a></p>
+<p><a href="mailto:info@kluzar.com">info@kluzar.com</a> · +92 328 5049744 · Sialkot, Pakistan · Serving businesses worldwide · <a href="https://support.kluzar.com/privacy/">Privacy Policy</a></p>
 </footer>
-<div style="text-align:center;max-width:100%;overflow:hidden;margin:16px auto"><script>atOptions = {'key' : 'd71fabfb23c8b56dcb01f3c142012e37','format' : 'iframe','height' : 90,'width' : 728,'params' : {}};</script><script data-cfasync="false" src="https://bauval.org/22/d71fabfb23c8b56dcb01f3c142012e37"></script></div>
-<div style="text-align:center;max-width:100%;overflow:hidden;margin:16px auto"><script>atOptions = {'key' : '97cb7f1b2c76eb588f1af4e0515a6792','format' : 'iframe','height' : 250,'width' : 300,'params' : {}};</script><script data-cfasync="false" src="https://bauval.org/22/97cb7f1b2c76eb588f1af4e0515a6792"></script></div>
+
+
 </body>
 </html>
